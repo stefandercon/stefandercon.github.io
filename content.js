@@ -6,6 +6,13 @@
 
    - To add something, copy a line, paste it above, and change the words.
    - To remove something, delete its line.
+   - Your own PDF? Upload it next to this file and write its name as the link,
+     e.g. aid-review.pdf (no spaces in the name, and capitals must match)
+   - Both a PDF and a journal page? Put the PDF first, then another | and the
+     journal page. It appears as a small "Publisher's page" link.
+   - Not published yet? Write Forthcoming or Conditionally accepted in place of
+     the year. It is then shown under New as well, with that status in bold.
+     When the paper is out, change it to the year.
    - No link? Leave the end of the line empty after the last |
    - Keep the ` marks at the start and end of each list, and do not use
      the ` mark inside a list.
@@ -35,34 +42,50 @@ policy: `
 2022 | Can the UK become a development superpower again? | Memo to the new Development Minister, From Poverty to Power | https://frompoverty.oxfam.org.uk/can-the-uk-become-a-development-superpower-again-stefan-dercons-memo-to-the-new-development-minister/
 `,
 
+podcasts: `
+2026 | Who should and shouldn’t get aid? | With Rachel Glennerster and Charles Kenny, The CGD Podcast, November | https://www.cgdev.org/blog/cgd-podcast-who-should-and-shouldnt-get-aid-stefan-dercon-and-charles-kenny
+2026 | “From third world to first”: successful development economics in the twenty-first century | Deep Dive with Richard Heydarian, October | https://www.listennotes.com/podcasts/deep-dive-with/from-third-world-to-first-Rqxy5NeGk2X/
+2026 | Implementing elite bargains | With Kurtis Lockhart, The Africa Urban Lab Podcast, June | https://www.buzzsprout.com/2604291/episodes/19279386-stefan-dercon-on-implementing-elite-bargins
+2026 | Gambling on Development | Oxford Policy Pod, February | https://oxfordpolicypod.captivate.fm/episode/https-youtu-be-mpvpw3q2wzq
+2025 | The future of aid | With Annalisa Prizzon and Daniel Pimlott, Prospect, November | https://www.prospectmagazine.co.uk/podcasts/policy-insights/71479/the-future-of-aid
+2025 | Aid cuts: gamble on development or risky retreat? | DevelopmentAid Dialogues, June | https://developmentaiddialogues.buzzsprout.com/2343370/episodes/17311459-aid-cuts-gamble-on-development-or-risky-retreat-insights-from-professor-stefan-dercon
+2024 | UK election reflection | With Laura Chappell, The CGD Podcast, August | https://www.cgdev.org/blog/cgd-podcast-uk-election-reflection-stefan-dercon-and-laura-chappell
+2024 | Gambling on Development? | With Brian Wong, Oxford Global Society, August | https://oxgs.org/2024/08/17/gambling-on-development-an-interview-with-stephan-dercon/
+2024 | The big picture: navigating the developing world | With Ali Hasanain, CDPR, Pakistan | https://www.cdpr.org.pk/podcast/the-big-picture-navigating-the-developing-world/
+2023 | Gambling on Development | The Devex Book Club, June | https://podcasts.apple.com/us/podcast/stefan-dercon-on-gambling-on-development/id1678140802?i=1000618650232
+2023 | Exploring elite bargains | The Aig-Imoukhuede Foundation Podcast | https://audiomack.com/aig-imoukhuedefoundation/song/exploring-elite-bargains-a-conversation-with-prof-stefan-dercon
+2022 | Does development aid actually work? | With Nick Spencer, Reading Our Times, November | https://podcasts.apple.com/gb/podcast/does-development-aid-actually-work-in-conversation/id1530952185?i=1000587853346
+2022 | The development bargain | With Dan Banik, In Pursuit of Development, November | https://in-pursuit-of-development.simplecast.com/episodes/stefan-dercon
+2022 | The role of local elites in a growth-based future | Growth Lab, Harvard Kennedy School, October | https://growthlab.hks.harvard.edu/digital-media/gambling-development-role-local-elites-growth-based-future/
+2022 | Why some countries win and others lose | Keen On, August | https://www.listennotes.com/podcasts/keen-on-america/stefan-dercon-on-africa-as-QHAv6DogBmM/
+2022 | A framework for the elite’s role in development | With Kurtis Lockhart, Charter Cities Podcast, July | https://chartercitiesinstitute.org/podcast/charter-cities-podcast-episode-49-a-framework-for-the-elites-role-in-development-with-stefan-dercon/
+2022 | In conversation | With Sophie van Huellen, Global Development Institute, Manchester, June | https://blog.gdi.manchester.ac.uk/in-conversation-stefan-dercon/
+2022 | Gambling on Development | With Owen Barder, Development Drums, June | https://developmentdrums.org/969
+`,
+
 articles: `
+Forthcoming | The political economy of foreign aid, past, present and future | Annual Review of Economics | aid-review.pdf
+Forthcoming | Growth in low-income countries: politics, policies, progress and predation | Journal of Economic Perspectives | growth-paper.pdf
+Forthcoming | Proud to belong: the impact of ethics training on police officers in Ghana | With Donna Harris, Oana Borcan, Bruno Schettini, Danila Serra and Henry Telli, American Economic Journal: Applied Economics | ghana-police.pdf | https://www.aeaweb.org/articles?id=10.1257/app.20250977
+Conditionally accepted | Group versus individual coaching for rural social protection programs: evidence from Uganda, Philippines, and Bangladesh | With Emily Beam, Lasse Brune, Narayan Das and others, American Economic Review: Insights | group-coaching.pdf | https://www.nber.org/papers/w34309
+2026 | Aspiring to a better future: can a simple psychological intervention reduce poverty? | With Kate Orkin, Robert Garlick, Mahreen Mahmud, Richard Sedlmayr and Johannes Haushofer, Review of Economic Studies | kenya-aspirations.pdf | https://doi.org/10.1093/restud/rdag100
+2026 | Anticipatory cash transfers for flood-affected households | With Ashley Pople, Ruth Hill and Ben Brunckhorst, World Bank Economic Review | https://doi.org/10.1093/wber/lhag016
 2026 | An agenda for implementation science in education | With Noam Angrist, Tahir Andrabi and others, Science | https://www.bsg.ox.ac.uk/news/global-education-research-must-shift-controlled-studies-what-works-scale-researchers-say
 2026 | The future in mind: aspirations and long-term outcomes in rural Ethiopia | With Tanguy Bernard, Kate Orkin, Giulio Schinaia and Alemayehu Seyoum Taffesse, Quarterly Journal of Economics | https://doi.org/10.1093/qje/qjag002
 2024 | Mind the gap between education policy and practice | With Noam Angrist, Nature Human Behaviour | https://doi.org/10.1038/s41562-024-02013-4
 2024 | The political economy of economic policy advice | Journal of African Economies | https://ideas.repec.org/a/oup/jafrec/v33y2024isupplement_2pii26-ii38..html
 2022 | Impacts of industrial and entrepreneurial jobs on youth: 5-year experimental evidence on factory job offers and cash grants in Ethiopia | With Christopher Blattman and Simon Franklin, Journal of Development Economics | https://ideas.repec.org/a/eee/deveco/v156y2022ics0304387821001619.html
-2021 | Aspirations, poverty, and education: evidence from India | With Pieter Serneels, Journal of Development Studies | https://ideas.repec.org/a/taf/jdevst/v57y2021i1p163-183.html
-2019 | Biased policy professionals | With Sheheryar Banuri and Varun Gauri, World Bank Economic Review | https://ideas.repec.org/a/oup/wbecrv/v33y2019i2p310-327..html
-2018 | The impacts of industrial and entrepreneurial work on income and health: experimental evidence from Ethiopia | With Christopher Blattman, American Economic Journal: Applied Economics | https://ideas.repec.org/a/aea/aejapp/v10y2018i3p1-38.html
-2014 | Live Aid revisited: long-term impacts of the 1984 Ethiopian famine on children | With Catherine Porter, Journal of the European Economic Association | https://ideas.repec.org/a/bla/jeurec/v12y2014i4p927-948.html
-2011 | Consumption risk, technology adoption and poverty traps: evidence from Ethiopia | With Luc Christiaensen, Journal of Development Economics | https://ideas.repec.org/a/eee/deveco/v96y2011i2p159-173.html
-2006 | Risk-sharing networks and insurance against illness | With Joachim De Weerdt, Journal of Development Economics | https://ideas.repec.org/a/eee/deveco/v81y2006i2p337-356.html
-2004 | Growth and shocks: evidence from rural Ethiopia | Journal of Development Economics | https://ideas.repec.org/a/eee/deveco/v74y2004i2p309-329.html
-2002 | Income risk, coping strategies, and safety nets | World Bank Research Observer | https://ideas.repec.org/a/oup/wbrobs/v17y2002i2p141-166.html
 `,
 
 papers: `
-2025 | Group versus individual coaching for rural social protection programs: evidence from Uganda, Philippines, and Bangladesh | With Emily Beam, Lasse Brune, Narayan Das and others, NBER | https://ideas.repec.org/p/nbr/nberwo/34309.html
+2026 | When development bargains are absent | UNU-WIDER Working Paper 2026/116 | https://www.wider.unu.edu/publication/when-development-bargains-are-absent
 2025 | The earlier the better? Cash transfers for drought response in Niger | With Ashley Pople, Patrick Premand and others, World Bank | https://ideas.repec.org/p/wbk/wbrwps/11138.html
 2024 | Does effective school leadership improve student progression and test scores? Evidence from a field experiment in Malawi | With Salman Asim, Ravinder Gera Casley and Donna Harris, World Bank | https://ideas.repec.org/p/wbk/wbrwps/10846.html
-2024 | Proud to belong: the impact of ethics training on police officers in Ghana | With Donna Harris, Oana Borcan, Danila Serra and others, CEPR | https://ideas.repec.org/p/cpr/ceprdp/19141.html
-2023 | Aspiring to a better future: can a simple psychological intervention reduce poverty? | With Kate Orkin, Robert Garlick, Mahreen Mahmud and others, NBER | https://ideas.repec.org/p/nbr/nberwo/31735.html
-2021 | Anticipatory cash transfers in climate disaster response | With Ashley Pople, Ruth Hill and Ben Brunckhorst, CSAE | https://ideas.repec.org/p/csa/wpaper/2021-07.html
 `,
 
 books: `
 2023 | Driving Digital Transformation: Lessons from Seven Developing Countries | With Benno Ndulu, Elizabeth Stuart and Peter Knaack, Oxford University Press. Free to read. | https://library.oapen.org/handle/20.500.12657/62890
-2016 | Dull Disasters? How Planning Ahead Will Make a Difference | With Daniel Clarke, Oxford University Press |
+2016 | Dull Disasters? How Planning Ahead Will Make a Difference | With Daniel Clarke, Oxford University Press. Free to read. | https://global.oup.com/academic/product/dull-disasters-9780198785576?cc=gb&lang=en
 2004 | Insurance Against Poverty | Editor, Oxford University Press |
 `
 };

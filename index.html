@@ -3,155 +3,110 @@
 <head>
 <meta charset="utf-8">
 <title>Stefan Dercon</title>
-<meta name="claude:search" content="Personal website of Stefan Dercon, Professor of Economic Policy at Oxford. One page with a short biography, books, policy writing, journal articles and working papers, each linked. Opens on an illustrated landscape running from terraced fields to a growing town. Also an academic homepage or publications list.">
+<meta name="claude:search" content="Personal website of Stefan Dercon, Professor of Economic Policy at Oxford. One page with a biography, photo and book at the top, then newest pieces, books, policy writing, journal articles and working papers, each linked, in white text on a dark blue background. Also an academic homepage or publications list.">
 <meta name="description" content="Stefan Dercon is Professor of Economic Policy at the University of Oxford and author of Gambling on Development. Books, research and policy writing.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1a15);--ink:light-dark(#14211c,#eaf0ea);--soft:light-dark(#4d5c55,#a9b9b0);--line:light-dark(#d5ddd7,#2a3d34);--sky:light-dark(#bfe1ea,#17323c);--deep:light-dark(#123f2f,#0a2b20);--gold:light-dark(#f3c53d,#d9ab2b);--red:light-dark(#c23a22,#ff8a6e)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{--ground:#1f2a3e;--ink:#fff;--soft:#fff;--line:#56617a;--link:#fff}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
-h2{font-size:clamp(30px,4vw,42px)}p{margin:0 0 1em;max-width:66ch}
-a{color:inherit;text-decoration-color:var(--red);text-underline-offset:3px}a:hover{color:var(--red)}
-:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-.band{padding:clamp(40px,6vw,76px) max(20px,calc((100vw - 1120px)/2))}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:24px 56px}
+body{color-scheme:dark;margin:0;background:var(--ground);color:var(--ink);font:18px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.15;margin:0;text-wrap:balance}
+h2{font-size:32px;color:#fff}p{margin:0 0 1em;max-width:68ch}
+a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid #6fb1f5;outline-offset:3px}
+.in{padding-inline:max(20px,calc((100vw - 1120px)/2))}
+.band{padding-block:clamp(36px,5vw,60px)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:20px 48px;border-top:1px solid var(--line)}
 @media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <style>
-header{background:var(--sky)}
-nav{display:flex;flex-wrap:wrap;gap:0 24px;padding:10px max(20px,calc((100vw - 1120px)/2))}
-nav a{display:flex;align-items:center;min-height:44px;font-weight:600;font-size:16px;text-decoration:none}nav a:hover{color:inherit;text-decoration:underline}
-.top{padding:clamp(24px,4vw,52px) max(20px,calc((100vw - 1120px)/2)) 0}
-h1{font-size:clamp(44px,7vw,76px)}
-.top p{font-size:clamp(18px,2vw,21px);line-height:1.45;margin:16px 0 0;max-width:42ch}
-header svg{display:block;width:100%;height:clamp(230px,34vw,440px);margin-top:-12px}
+header a{color:#fff}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;padding-block:30px 18px}
+h1{font-size:clamp(34px,4.4vw,46px)}.bar p{margin:6px 0 0;font-size:19px;color:var(--soft)}
+.util{display:flex;flex-wrap:wrap;gap:0 22px;font-size:16px}.util a,nav a{display:flex;align-items:center;min-height:44px;text-decoration:none}.util a:hover,nav a:hover{text-decoration:underline}
+nav{display:flex;flex-wrap:wrap;gap:0 30px;border-block:1px solid var(--line);font-size:19px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:32px 48px;padding-block:44px 56px;align-items:start}
+.hero.pic{grid-template-columns:230px minmax(0,1fr) 200px;gap:32px 40px}
+.hero img{display:block;width:100%;height:auto}
+.hero p:last-child{margin:0}
+.book{text-decoration:none;display:block}.book:hover .cap{text-decoration:underline}
+.cover{background:#fff;color:#1f2a3e;aspect-ratio:2/3;padding:20px 18px;display:flex;flex-direction:column;justify-content:space-between;font:600 25px/1.1 "Source Serif 4",Georgia,serif}
+.cover span{font:600 15px/1.3 "Source Sans 3",sans-serif}
+.cap{display:block;font-size:16px;line-height:1.35;margin-top:12px;color:var(--soft)}
+@media(max-width:900px){.hero.pic{grid-template-columns:minmax(0,1fr) 190px}.hero.pic #photo{grid-column:1/-1;max-width:230px}}
+@media(max-width:620px){.hero,.hero.pic{grid-template-columns:minmax(0,1fr)}.book{max-width:180px}nav{gap:0 22px;font-size:18px}}
 </style>
 <header>
-<nav aria-label="Main"><a href="#about">About</a><a href="#books">Books</a><a href="#policy">Policy writing</a><a href="#research">Research</a><a href="#contact">Contact</a></nav>
-<div class="top"><h1>Stefan Dercon</h1><p>Professor of Economic Policy at the University of Oxford. I work on what keeps some people and countries poor, and on how that changes.</p></div>
-<svg viewBox="0 0 1440 440" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Terraced fields with a road leading to a growing town">
-<defs>
-<clipPath id="t"><path d="M0 262C150 196 330 176 500 232S720 390 900 440H0Z"/></clipPath>
-<linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#8fbf8a"/><stop offset="1" stop-color="#4f9468"/></linearGradient>
-</defs>
-<circle cx="1120" cy="92" r="46" fill="var(--gold)"/>
-<path fill="#8fbcc4" d="M0 190C90 150 150 96 230 108S360 170 450 138 600 60 700 92 850 176 960 150 1160 92 1250 118 1380 160 1440 146V440H0Z"/>
-<path fill="#6aa39f" d="M0 236C120 210 260 166 400 190S640 236 780 206 1010 176 1160 202 1360 214 1440 196V440H0Z"/>
-<path fill="url(#g)" d="M620 300C800 244 1000 232 1180 242S1370 250 1440 240V440H620Z"/>
-<!-- town -->
-<g>
-<path fill="#f7f4ea" d="M930 214h46v46h-46zM1050 176h38v78h-38zM1096 150h44v104h-44zM1150 192h52v60h-52z"/>
-<path fill="#d3dcd6" d="M962 214h14v46h-14zM1076 176h12v78h-12zM1126 150h14v104h-14zM1186 192h16v60h-16z"/>
-<path fill="#2f6470" d="M1058 188h10v8h-10zM1058 206h10v8h-10zM1058 224h10v8h-10zM1104 162h14v8h-14zM1104 180h14v8h-14zM1104 198h14v8h-14zM1104 216h14v8h-14zM1160 204h18v8h-18zM1160 222h18v8h-18z"/>
-<path fill="#e9efe9" d="M1214 214l28-20v20l28-20v20l28-20v20l28-20v62h-112z"/>
-<path fill="#c23a22" d="M1214 214l28-20v20zM1242 214l28-20v20zM1270 214l28-20v20zM1298 214l28-20v20z"/>
-<path fill="#2f6470" d="M1228 228h84v8h-84z"/>
-<path fill="none" stroke="#c23a22" stroke-width="5" d="M1018 256V120M992 128h96M1018 120l-22 8M1018 120l52 8M1078 128v26"/>
-</g>
-<!-- terraces -->
-<path fill="#2f7d55" d="M0 262C150 196 330 176 500 232S720 390 900 440H0Z"/>
-<g clip-path="url(#t)" fill="none" stroke-width="13">
-<path stroke="#f3c53d" d="M-10 296C150 230 330 208 490 264S700 410 860 470"/>
-<path stroke="#78b46c" d="M-10 326C150 262 320 240 470 296S640 410 760 470"/>
-<path stroke="#f3c53d" d="M-10 358C140 296 310 274 450 328S600 420 690 470"/>
-<path stroke="#78b46c" d="M-10 390C130 330 290 308 430 360S540 430 600 470"/>
-</g>
-<!-- farm houses -->
-<g><path fill="#f7f4ea" d="M296 178h44v28h-44zM352 186h34v24h-34z"/><path fill="#c23a22" d="M290 180l28-18 28 18zM347 188l22-15 22 15z"/><path fill="#14211c" d="M312 190h11v16h-11zM364 196h9v14h-9z"/></g>
-<!-- road -->
-<path fill="#f7f4ea" d="M560 440C700 396 900 392 960 350S880 300 960 280 1050 262 1062 254h14c-10 14-40 22-84 34s-6 28 26 66-120 62-190 86Z"/>
-<path fill="var(--deep)" d="M0 408C200 372 420 396 640 414S1180 424 1440 384V440H0Z"/>
-</svg>
+<div class="bar in"><div><h1>Stefan Dercon</h1><p>Professor of Economic Policy, University of Oxford</p></div>
+<div class="util" id="util"><a href="https://www.bsg.ox.ac.uk/people/stefan-dercon">Blavatnik School</a><a href="https://www.csae.ox.ac.uk/">CSAE</a><a href="https://scholar.google.com/citations?hl=en&amp;user=bxgzXewAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Google Scholar</a><a href="https://x.com/gamblingondev">X</a></div></div>
+<nav class="in" aria-label="Main"><a href="#new">New</a><a href="#books">Books</a><a href="#policy">Policy writing</a><a href="#podcasts">Podcasts</a><a href="#research">Research</a><a href="#contact">Contact</a><a href="students.html">Prospective students and RAs</a></nav>
+<div class="hero in" id="hero">
+<div>
+<p>Stefan Dercon is an economist who works on what keeps some people and countries poor, and on how that changes. He combines academic research with advising governments, and promotes the use of evidence in decision making.</p>
+<p>He is Professor of Economic Policy at the <a href="https://www.bsg.ox.ac.uk/people/stefan-dercon">Blavatnik School of Government</a> and the Department of Economics, a Fellow of Jesus College, and Director of the <a href="https://www.csae.ox.ac.uk/">Centre for the Study of African Economies</a>. He is also Academic Director of the <a href="https://www.csae.ox.ac.uk/economic-policy-network">Economic Policy Network</a> and a co-founder of <a href="https://openpea.csae.ox.ac.uk/home">Open PEA</a>.</p>
+<p>He was Chief Economist of the UK’s Department for International Development from 2011 to 2017, and Development Policy Advisor to successive Foreign Secretaries from 2020 to 2022. He was appointed CMG in 2018 and elected a Fellow of the British Academy in 2025.</p>
+</div>
+<a class="book" href="https://www.hurstpublishers.com/book/gambling-on-development/"><span class="cover" id="cover">Gambling on Development<span>Stefan Dercon</span></span><span class="cap">Gambling on Development: Why Some Countries Win and Others Lose (Hurst, 2022)</span></a>
+</div>
 </header>
 
 <main>
 <style>
-#about .lead{font:500 clamp(22px,2.6vw,28px)/1.35 Newsreader,Georgia,serif;max-width:36em}
-#about img{width:100%;max-width:280px;margin-top:20px;display:block}
-</style>
-<section class="band two" id="about">
-<div><h2>About</h2><div id="photo"></div></div>
-<div>
-<p class="lead">I combine academic research with advising governments, and try to get evidence used where decisions are made.</p>
-<p>I am Professor of Economic Policy at the <a href="https://www.bsg.ox.ac.uk/people/stefan-dercon">Blavatnik School of Government</a> and the Department of Economics, a Fellow of Jesus College, and Director of the <a href="https://www.csae.ox.ac.uk/">Centre for the Study of African Economies</a>. I am also Academic Director of the <a href="https://www.csae.ox.ac.uk/economic-policy-network">Economic Policy Network</a> and a co-founder of <a href="https://openpea.csae.ox.ac.uk/home">Open PEA</a>, which publishes open political economy analysis.</p>
-<p>From 2011 to 2017 I was Chief Economist of the UK’s Department for International Development, and from 2020 to 2022 Development Policy Advisor to successive Foreign Secretaries. Before returning to Oxford I held posts at Addis Ababa University, KU Leuven and UNU-WIDER in Helsinki.</p>
-<p>I studied economics and philosophy in Leuven, and took my MPhil and DPhil in economics at Oxford. I was appointed CMG in 2018 and elected a Fellow of the British Academy in 2025.</p>
-</div>
-</section>
-
-<style>
-#books{background:var(--deep);color:#f4f7f2}#books a{text-decoration-color:#f3c53d}#books a:hover{color:#f3c53d}
-.main{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:28px 48px;margin:32px 0 44px;align-items:center}
-.cover{background:#f3c53d;color:#14211c;aspect-ratio:2/3;padding:22px 20px;display:flex;flex-direction:column;justify-content:space-between;font:600 29px/1.05 Newsreader,Georgia,serif}
-.cover span{font:600 15px/1.3 "Public Sans",sans-serif}
-.main h3{font-size:clamp(28px,3.6vw,40px);margin-bottom:14px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;background:#f3c53d;color:#14211c!important;font-weight:600;text-decoration:none}.btn:hover{background:#fff}
-#booklist{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px 40px;border-top:1px solid #ffffff40;padding-top:28px}
-#booklist h3{font-size:22px;line-height:1.2;margin-bottom:6px}#booklist p{font-size:16px;margin:0;color:#cfdcd3}
-@media(max-width:600px){.main{grid-template-columns:minmax(0,1fr)}.cover{width:180px;font-size:24px}}
-</style>
-<section class="band" id="books">
-<h2>Books</h2>
-<div class="main">
-<div class="cover" aria-hidden="true">Gambling on Development<span>Stefan Dercon</span></div>
-<div><h3>Gambling on Development: Why Some Countries Win and Others Lose</h3>
-<p>Why have some countries prospered while others have not? The answer is not one set of policies. It is whether those with power strike a development bargain: a shift from protecting their own position to gambling on growth.</p>
-<p>“[An] urgent and important book.” <em>Financial Times</em></p>
-<a class="btn" href="https://www.hurstpublishers.com/book/gambling-on-development/">See the book at Hurst</a></div>
-</div>
-<div id="booklist"></div>
-</section>
-
-<style>
 .list{list-style:none;margin:0;padding:0}
-.list li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:0 16px;padding:16px 0;border-top:1px solid var(--line)}
-.list li:first-child{border-top:0;padding-top:4px}
-.list b{font-weight:600;color:var(--red);font-variant-numeric:tabular-nums}
-.list a,.list .t{font:600 20px/1.28 Newsreader,Georgia,serif}
-.list small{display:block;font-size:15px;color:var(--soft);margin-top:4px}
-.sub{font-size:26px;margin:40px 0 18px}.sub:first-child{margin-top:4px}
-#research{border-top:1px solid var(--line)}.side{color:var(--soft);font-size:16px;margin-top:14px}
-#contact{background:var(--gold);color:#14211c}#contact a{text-decoration-color:currentColor}#contact a:hover{color:inherit;text-decoration-thickness:3px}
-#contact .mail{font:600 clamp(21px,3.4vw,34px)/1.2 Newsreader,Georgia,serif;overflow-wrap:anywhere}
+.list li{display:grid;grid-template-columns:122px minmax(0,1fr);gap:0 14px;padding:13px 0}
+@media(max-width:620px){.list li{grid-template-columns:minmax(0,1fr)}}
+.list li:first-child{padding-top:4px}
+.list b{font-weight:600;color:var(--soft);font-variant-numeric:tabular-nums}
+.list a,.list .t{font-weight:600;font-size:19px;line-height:1.35}
+.list small a{font:inherit}
+.more{margin:14px 0 0;font-weight:600;font-size:19px}
+.list strong{display:block;font-size:16px;margin-top:3px}
+.list small{display:block;font-size:16px;color:var(--soft);margin-top:2px}
+#newlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}#newlist li{display:block}#newlist b{display:none}#newlist li:nth-child(2){padding-top:4px}
+@media(max-width:620px){#newlist{grid-template-columns:minmax(0,1fr)}#newlist li:nth-child(2){padding-top:13px}}
+h3{font-size:23px;color:#fff}.sub{margin:36px 0 14px}.sub:first-child{margin-top:4px}
+.side{color:var(--soft);font-size:16px;margin:10px 0 0}
+#booklist h3{font-size:22px}#booklist div{margin-bottom:26px}#booklist div:last-child{margin:0}#booklist p{margin:6px 0 0}
 </style>
-<section class="band two" id="policy">
-<div><h2>Policy writing</h2><p class="side">Essays, comment and interviews on aid, growth, jobs, learning and crises.</p></div>
-<ul class="list" id="policylist"></ul>
-</section>
-
-<section class="band two" id="research">
-<div><h2>Research</h2><p class="side">A selection. The full record is on <a href="https://ideas.repec.org/e/pde40.html">RePEc</a> and my <a href="https://www.bsg.ox.ac.uk/people/stefan-dercon">Oxford page</a>.</p></div>
-<div><h3 class="sub">Journal articles</h3><ul class="list" id="articlelist"></ul>
-<h3 class="sub">Working papers</h3><ul class="list" id="paperlist"></ul></div>
-</section>
-
-<section class="band two" id="contact">
-<h2>Contact</h2>
-<div><p><a class="mail" href="mailto:stefan.dercon@bsg.ox.ac.uk">stefan.dercon@bsg.ox.ac.uk</a></p>
-<p>Blavatnik School of Government, Radcliffe Observatory Quarter, Woodstock Road, Oxford OX2 6GG</p>
-<p><a href="https://x.com/gamblingondev">@gamblingondev on X</a></p>
-<p style="font-size:15px;margin:0">Last updated <span id="updated"></span></p></div>
-</section>
+<section class="band two in" id="new"><h2>New</h2><ul class="list" id="newlist"></ul></section>
+<section class="band two in" id="books"><h2>Books</h2><div id="booklist">
+<div><h3><a href="https://www.hurstpublishers.com/book/gambling-on-development/">Gambling on Development: Why Some Countries Win and Others Lose</a></h3>
+<p>Hurst, 2022. Countries prosper when those with power strike a development bargain: a shift from protecting their own position to gambling on growth. “[An] urgent and important book.” <em>Financial Times</em></p></div>
+</div></section>
+<section class="band two in" id="policy"><div><h2>Policy writing</h2><p class="side">Essays, comment and interviews</p></div><ul class="list" id="policylist"></ul></section>
+<section class="band two in" id="podcasts"><h2>Podcasts</h2><ul class="list" id="podcastlist"></ul></section>
+<section class="band two in" id="research"><div><h2>Research</h2><p class="side">A selection of recent work.</p></div>
+<div><h3 class="sub">Journal articles, published and accepted</h3><ul class="list" id="articlelist"></ul><p class="more"><a href="https://scholar.google.com/citations?hl=en&amp;user=bxgzXewAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">More publications at Google Scholar</a></p><h3 class="sub">Working papers</h3><ul class="list" id="paperlist"></ul></div></section>
 </main>
+<footer id="contact"><div class="band two in"><h2>Contact</h2><div>
+<p>stefan.dercon “at” economics.ox.ac.uk</p>
+<p>Prospective students and research assistants: please <a href="students.html">read this page first</a>.</p>
+<p>Blavatnik School of Government, Radcliffe Observatory Quarter, Woodstock Road, Oxford OX2 6GG</p>
+<p style="font-size:16px;margin:0;color:var(--soft)">Last updated <span id="updated"></span></p></div></div></footer>
 
 <script src="content.js"></script>
 <script>
 {
+/* Pictures and CV appear by themselves once these files are uploaded next to this one:
+   photo.jpg, cover.jpg and cv.pdf */
 const S=window.SITE||{},$=i=>document.getElementById(i);
 const el=(t,x,c)=>{const e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;return e};
-const rows=s=>(s||'').split('\n').map(l=>l.trim()).filter(Boolean).map(l=>{const[y,t,d,u]=l.split('|').map(x=>x.trim());return{y,t,d,u}}).filter(r=>r.t);
-const title=r=>{if(!/^https?:/.test(r.u||''))return el('span',r.t,'t');const a=el('a',r.t);a.href=r.u;return a};
-const fill=(id,s)=>$(id).replaceChildren(...rows(s).map((r,i,all)=>{const li=el('li'),d=el('div');d.append(title(r));if(r.d)d.append(el('small',r.d));li.append(el('b',i&&all[i-1].y===r.y?'':r.y),d);return li}));
-fill('policylist',S.policy);fill('articlelist',S.articles);fill('paperlist',S.papers);
-$('booklist').replaceChildren(...rows(S.books).map(r=>{const d=el('div'),h=el('h3');h.append(title(r));h.firstChild.className='';d.append(h,el('p',r.d+(/\.$/.test(r.d)?' ':', ')+r.y));return d}));
+const rows=s=>(s||'').split('\n').map(l=>l.trim()).filter(Boolean).map(l=>{const[y,t,d,u,j]=l.split('|').map(x=>x.trim());return{y,t,d,u,j}}).filter(r=>r.t);
+const title=r=>{if(!/^(https?:\/\/\S+|[\w.() -]+\.pdf)$/i.test(r.u||''))return el('span',r.t,'t');const a=el('a',r.t);a.href=r.u;return a};
+const fill=(id,l)=>$(id).replaceChildren(...l.map((r,i)=>{const li=el('li'),d=el('div');d.append(title(r));if(r.st)d.append(el('strong',r.st));if(r.d){const s=el('small',r.d);if(/^https?:/.test(r.j||'')){const a=el('a','Publisher’s page');a.href=r.j;s.append('. ',a)}d.append(s)}li.append(el('b',i&&l[i-1].y===r.y?'':r.y),d);return li}));
+const P=rows(S.policy),A=rows(S.articles);
+fill('policylist',P);fill('podcastlist',rows(S.podcasts));fill('articlelist',A);fill('paperlist',rows(S.papers));
+fill('newlist',[...A.filter(r=>!/^\d+$/.test(r.y)).map(r=>({...r,st:r.y})),...A.filter(r=>/^\d+$/.test(r.y)).slice(0,1),...rows(S.papers).slice(0,1),...P.slice(0,2)]);
+$('booklist').append(...rows(S.books).map(r=>{const d=el('div'),h=el('h3');h.append(title(r));h.firstChild.className='';d.append(h,el('p',(r.d||'')+(/\.$/.test(r.d)?' ':', ')+r.y));return d}));
 $('updated').textContent=S.updated||'';
-if((S.photo||'').trim()){const i=el('img');i.src=S.photo.trim();i.alt='Stefan Dercon';$('photo').append(i)}
+const pic=(src,alt,ok)=>{const i=new Image();i.alt=alt;i.onload=()=>ok(i);i.src=src};
+pic((S.photo||'').trim()||'photo.jpg','Stefan Dercon',i=>{const d=el('div');d.id='photo';d.append(i);$('hero').prepend(d);$('hero').classList.add('pic')});
+pic('cover.jpg','Cover of Gambling on Development',i=>$('cover').replaceWith(i));
+if(location.protocol!=='file:')fetch('cv.pdf',{method:'HEAD'}).then(r=>{if(r.ok&&/pdf/.test(r.headers.get('content-type')||'')){const a=el('a','CV');a.href='cv.pdf';$('util').prepend(a)}}).catch(()=>{});
 }
 </script>
 </body>
