@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Media coverage</title>
+<meta name="claude:search" content="Media coverage page on Stefan Dercon's website: press articles, interviews and book reviews since 2022, grouped by international, Pakistan, Nigeria, and the rest of Africa and South Asia, each with outlet and link. White text on a dark blue background.">
+<meta name="description" content="Media coverage of Stefan Dercon, University of Oxford: articles, interviews and reviews.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+*{box-sizing:border-box}
+body{color-scheme:dark;margin:0;background:#1f2a3e;color:#fff;font:19px/1.6 "Source Sans 3",system-ui,sans-serif}
+h1,h2,.name{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.15;margin:0;text-wrap:balance}
+a{color:#fff;text-underline-offset:3px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid #6fb1f5;outline-offset:3px}
+.in{padding-inline:max(20px,calc((100vw - 1120px)/2))}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 32px;padding-block:22px;border-bottom:1px solid #56617a}
+.name{font-size:30px}.name a{text-decoration:none}
+main{padding-block:44px 70px}
+h1{font-size:clamp(32px,4.4vw,44px);max-width:20em}
+section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:14px 48px;border-top:1px solid #56617a;margin-top:40px;padding-top:36px}
+h2{font-size:27px}p{margin:0 0 1em;max-width:66ch}p:last-child{margin:0}
+@media(max-width:760px){section{grid-template-columns:minmax(0,1fr)}}
+.list{list-style:none;margin:0;padding:0}
+.list li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:0 14px;padding:11px 0}.list li:first-child{padding-top:4px}
+.list b{font-weight:600;font-variant-numeric:tabular-nums}.list a,.t{font-weight:600;line-height:1.35}
+.list small{display:block;font-size:16px}
+</style>
+</head>
+<body>
+<header class="in"><div class="name"><a href="index.html">Stefan Dercon</a></div><a href="index.html">Back to the main page</a></header>
+<main class="in">
+<h1>Media coverage</h1>
+<p style="margin-top:16px">A selection of articles, interviews, mentions, and reviews from the past five years. Unfortunately, some outlets have paywalls.</p>
+<section><h2>International press</h2><ul class="list" id="media"></ul></section>
+<section><h2>Pakistan</h2><ul class="list" id="mediaPakistan"></ul></section>
+<section><h2>Nigeria</h2><ul class="list" id="mediaNigeria"></ul></section>
+<section><h2>Elsewhere in Africa and South Asia</h2><ul class="list" id="mediaRegions"></ul></section>
+<section><h2>Reviews of Gambling on Development</h2><ul class="list" id="mediaReviews"></ul></section>
+</main>
+<script src="content.js"></script>
+<script>
+/* The lists on this page are kept in content.js */
+for(const id of ['media','mediaPakistan','mediaNigeria','mediaRegions','mediaReviews']){
+let last='';const ul=document.getElementById(id);
+for(const line of (window.SITE[id]||'').split('\n')){
+const [y,t,d,u]=line.split('|').map(x=>x.trim());if(!t)continue;
+const li=document.createElement('li'),b=document.createElement('b'),box=document.createElement('div'),s=document.createElement('small');
+const a=document.createElement(/^https?:/.test(u||'')?'a':'span');a.textContent=t;if(a.tagName==='A')a.href=u;else a.className='t';
+b.textContent=y===last?'':y;last=y;s.textContent=d||'';box.append(a,s);li.append(b,box);ul.append(li)}}
+</script>
+</body>
+</html>

@@ -26,6 +26,7 @@ updated: `December 2026`,
 
 policy: `
 2026 | Mismatched incentives and wrong geographies: the risk of making aid harmful | ISPI, December | https://www.ispionline.it/en/publication/mismatched-incentives-and-wrong-geographies-the-risk-of-making-aid-harmful-254264
+2026 | Why development cannot be imported | Oxford Geopolitica, December | https://oxfordgeopolitica.substack.com/p/why-development-cannot-be-imported
 2026 | Can a one-hour documentary change long-term economic behaviour? | VoxDev, July | https://voxdev.org/topic/education/can-one-hour-documentary-change-long-term-economic-behaviour
 2026 | China’s rise from a very poor to a higher-middle income country | Interview, D+C Development and Cooperation, July | https://www.dandc.eu/en/article/china-development-interview-stefan-dercon
 2026 | Cash has to fill the gap in the poorest places on earth | With Nick Allardice, Center for Global Development, July | https://www.cgdev.org/blog/no-one-stepping-people-poorest-places-earth-cash-has-fill-gap
@@ -87,5 +88,91 @@ books: `
 2023 | Driving Digital Transformation: Lessons from Seven Developing Countries | With Benno Ndulu, Elizabeth Stuart and Peter Knaack, Oxford University Press. Free to read. | https://library.oapen.org/handle/20.500.12657/62890
 2016 | Dull Disasters? How Planning Ahead Will Make a Difference | With Daniel Clarke, Oxford University Press. Free to read. | https://global.oup.com/academic/product/dull-disasters-9780198785576?cc=gb&lang=en
 2004 | Insurance Against Poverty | Editor, Oxford University Press |
+`,
+
+/* ---- The lists below appear on the separate page media.html ---- */
+
+media: `
+2025 | The Tories are making a fatal mistake in push to cut UK foreign aid to a new low | By Stefan Dercon, The Independent | https://www.independent.co.uk/voices/uk-aid-tory-cuts-badenoch-africa-b2842464.html
+2025 | What the closure of USAID is really costing the world | Financial Times, August | https://www.ft.com/content/0a13ad23-eaa8-475d-a2a9-5e67ff0b2756
+2025 | Africa must deal with a world of shrinking aid | Financial Times | https://www.ft.com/content/9396cee1-c1c2-4e34-ad75-37dbd77f1176
+2025 | Myanmar earthquake aid complicated by its isolation | The New York Times, March | https://www.nytimes.com/2025/03/28/world/asia/myanmar-earthquake-aid.html
+2025 | Aid cannot make poor countries rich | The Economist, March | https://www.economist.com/finance-and-economics/2025/03/06/aid-cannot-make-poor-countries-rich
+2025 | Can international aid survive in a crumbling world order? | Financial Times, March | https://www.ft.com/content/b3667445-a242-46fb-bcb3-0a21386ce355
+2025 | Musk is wrong about foreign aid | By Stefan Dercon, The Independent | https://www.independent.co.uk/voices/musk-trump-starmer-foreign-aid-defence-b2707990.html
+2025 | African elites should align themselves with their countries’ needs | The Economist, special report, January | https://www.economist.com/special-report/2025/01/06/african-elites-should-align-themselves-with-their-countries-needs
+2022 | Will Ethiopia’s peace deal last? | Expert round-up, Foreign Policy, December | https://foreignpolicy.com/author/stefan-dercon/
+2022 | What’s the secret sauce that lets some poor countries prosper? | Interview, NPR, December | https://www.npr.org/sections/goatsandsoda/2022/12/05/1138927037/whats-the-secret-sauce-that-lets-some-poor-countries-prosper
+2022 | More of UK’s foreign aid budget spent in Britain than in poor countries, study finds | The Independent | https://www.independent.co.uk/independentpremium/uk-news/foreign-aid-budget-rishi-sunak-b2213364.html
+2022 | Billions in foreign aid never leaves Britain under Sunak rules | The Guardian, October | https://www.theguardian.com/global-development/2022/oct/29/billions-in-foreign-aid-never-leaves-britain-under-sunak-rules-analysis
+2022 | UK “James Bonds” warned against aid cuts, says former FCDO official | Devex, August | https://www.devex.com/news/uk-james-bonds-warned-against-aid-cuts-says-former-fcdo-official-103802
+2022 | Former senior FCDO official offers insider view of the UK aid cuts | Interview, Devex, June | https://www.devex.com/news/former-senior-fcdo-official-offers-insider-view-of-the-uk-aid-cuts-103360
+2022 | Stefan Dercon: why beer and pizza are integral to development | Interview, Devex, June | https://www.devex.com/news/stefan-dercon-why-beer-and-pizza-are-integral-to-development-103242
+2022 | Why do some countries remain poor? | With David Pilling, the Financial Times’s Rachman Review podcast, May | https://africaleadership.net/why-do-some-countries-remain-poor/
+`,
+
+mediaPakistan: `
+2026 | Tariff rationalised to remove import distortions | Report on keynote address, Business Recorder, February | https://www.brecorder.com/news/40407650/tariff-rationalised-to-remove-import-distortions-kayani
+2026 | Pakistan may return to IMF if reforms lag behind growth, warns Oxford economist | Pakistan Today, February | https://www.pressreader.com/pakistan/pakistan-today-lahore/20260217/textview
+2026 | Pakistan’s economic path: where short run keeps beating the long run | Profit, Pakistan Today, February | https://profit.pakistantoday.com.pk/2026/02/16/pakistans-economic-path-where-short-run-keeps-beating-the-long-run
+2025 | PM foresees Pakistan as economic power | The Express Tribune, May | https://tribune.com.pk/story/2547492/pm-foresees-pakistan-as-economic-power
+2025 | PM Sharif calls for economic policies to revive Pakistan’s export competitiveness | Arab News, May | https://www.arabnews.pk/pakistan/pm-sharif-calls-for-economic-policies-to-revive-pakistans-export-competitiveness-2601900
+2025 | Belgian-British economist stresses need for effective industry policy in Pakistan | Business Recorder, May | https://www.brecorder.com/news/40363855/belgian-british-economist-stresses-need-for-effective-industry-policy-in-pakistan
+2025 | Uraan Pakistan: if wishes were horses | Opinion, Business Recorder, January | https://www.brecorder.com/news/40341199/uraan-pakistan-if-wishes-were-horses
+2025 | Home-Grown Economic Plan: does the PM have Aurangzeb’s back? | BR Research, Business Recorder, January | https://www.brecorder.com/news/40340534/home-grown-economic-plan-does-the-pm-have-aurangzebs-back
+2024 | Firewall blocks govt’s $1tr goal | The Express Tribune, November | https://tribune.com.pk/story/2512577/firewall-blocks-govts-1tr-goal
+2024 | Reforms and the IMF | Opinion, Dawn, September | https://www.dawn.com/news/1858888
+2024 | Home-grown economic plan paradox | Opinion, The Express Tribune, September | https://tribune.com.pk/story/2492782/home-grown-economic-plan-paradox
+2024 | Trickle-down trouble | Opinion, The News, August | https://www.thenews.com.pk/print/1224783-trickle-down-trouble
+2024 | Planning for a brighter future | Dawn, August | https://www.dawn.com/news/1854773/planning-for-a-brighter-future
+2024 | UK economist proposes “radical” reforms aimed at boosting economy | Business Recorder, August | https://www.brecorder.com/news/40319038/uk-economist-proposes-radical-reforms-aimed-at-boosting-economy
+2024 | High power costs | Dawn, August | https://www.dawn.com/news/1852566/high-power-costs
+2024 | PM Shehbaz to unveil new economic plan on August 14 to drive liberalisation | Dawn, August | https://www.dawn.com/news/1851521
+2024 | Stefan Dercon plan sees 6% growth | The Express Tribune, August | https://tribune.com.pk/story/2487104/stefan-dercon-plan-sees-6-growth
+2024 | BOP hosts Prof Stefan Dercon | Business Recorder, August | https://www.brecorder.com/news/40315543
+2024 | “Pakistan economy stifles productivity growth” | Dawn, July | https://www.dawn.com/news/1847370
+2024 | Dichotomous behaviour | Opinion, Dawn, July | https://www.dawn.com/news/1846979
+2024 | A budget for the elites, by the elites | The Express Tribune, July | https://tribune.com.pk/story/2477346/a-budge-for-the-elites-by-the-elites
+2024 | Dercon-ian homegrown solutions | Opinion, The Friday Times, July | https://thefridaytimes.com/06-Jul-2024/dercon-ian-homegrown-solutions
+2024 | Pakistan seeks UK advice for economic plan | The Express Tribune, May | https://tribune.com.pk/story/2468625/riding-two-horses-at-once-pakistan-seeks-uk-advice-for-economic-plan
+2024 | UK-based consultant being hired to prepare stabilisation programme | The News, May | https://www.thenews.com.pk/print/1187369-uk-based-consultant-being-hired-to-prepare-stabilisation-programme
+2024 | Seeking guidance from Prof Dercon | Opinion, Business Recorder, May | https://www.brecorder.com/news/40303081
+2024 | Home-grown economic uplift: PM constitutes committee | Business Recorder, May | https://www.brecorder.com/news/40302924
+2024 | Pakistan’s sovereignty in dire straits | Dawn, May | https://www.dawn.com/news/1831622
+2024 | Time to act is now | By Stefan Dercon, Dawn, April | https://www.dawn.com/news/1826612
+2023 | Time for paradigm shift in policies | Dawn, October | https://www.dawn.com/news/1778858/time-for-paradigm-shift-in-policies
+2023 | Even elites are losing due to “untenable” economic status quo: UK expert | Dawn, September | https://www.dawn.com/news/1777543/even-elites-are-losing-due-to-untenable-economic-status-quo-uk-expert
+2023 | Pakistan elite bargain just focused on maintaining status quo: UK scholar | Geo News, September | https://www.geo.tv/latest/511378-pakistan-elite-bargain-just-focused-on-maintaining-status-quo-uk-scholar
+2023 | Pakistan’s politics, economic policies need to be aligned | Business Recorder, September | https://www.brecorder.com/news/40264636
+2023 | “Elites struggle to capture resources” | The Express Tribune, September | https://tribune.com.pk/story/2437328/elites-struggle-to-capture-resources
+`,
+
+mediaNigeria: `
+2026 | Nigeria must break from “elite bargain”, economist tells Tinubu | News Central, November | https://newscentraltv.com/nigeria-must-break-from-elite-bargain-economist-tells-tinubu/
+2026 | Key takeaways from 32nd Nigerian Economic Summit | Vanguard, November | https://www.vanguardngr.com/2026/11/key-takeaways-from-32nd-nigerian-economic-summit/
+2026 | At Economic Summit, Tinubu says the Nigerian story is being rewritten | Report including keynote address, ThisDay, October | https://www.thisdaylive.com/2026/10/27/at-economic-summit-tinubu-says-the-nigerian-story-is-being-rewritten/
+2026 | Nigeria must break oil-rent model to unlock growth, jobs: Oxford professor | BusinessDay, October | https://businessday.ng/news/article/nigeria-must-break-oil-rent-model-to-unlock-growth-jobs-oxford-professor/
+2026 | NES#32: making economic growth work for Nigerians | Vanguard, October | https://www.vanguardngr.com/2026/10/nes32-making-economic-growth-work-for-nigerians/
+2022 | Nigeria trapped in elite bargain crisis, says Dercon, Oxford economist | The Guardian (Nigeria), October | https://guardian.ng/news/nigeria-trapped-in-elite-bargain-crisis-says-dercon-oxford-economist/
+2022 | Oxford professor says elite consensus, others key to Nigeria’s development | BusinessDay, October | https://businessday.ng/business-economy/article/oxford-professor-says-elite-consensus-others-key-to-nigerias-development/
+2022 | “Nigeria to house world’s poorest people by 2030” | The Guardian (Nigeria), October | https://guardian.ng/business-services/nigeria-to-house-worlds-poorest-people-by-2030/
+2022 | Aig-Imoukhuede Foundation hosts session on elite consensus | Leadership, October | https://leadership.ng/aig-imoukhuede-foundation-hosts-session-on-elite-consensus/
+`,
+
+mediaRegions: `
+2023 | Economic perspectives | Interview, Capital, Ethiopia, January | https://capitalethiopia.com/2023/01/11/economic-perspectives/
+2023 | Le Niger pariera-t-il sur le développement ? | Lecture in Niamey, in French, Afrique XXI, January | https://afriquexxi.info/Le-Niger-pariera-t-il-sur-le-developpement
+2022 | Renewing the “elite bargain” for Bangladesh’s future growth | Interview, The Business Standard, Bangladesh, July | https://www.tbsnews.net/features/panorama/forging-new-elite-bargain-post-ldc-bangladesh-451762
+2022 | In praise of African technocrats | By Stefan Dercon, on Tanzania’s Benno Ndulu and others, African Arguments, June | https://allafrica.com/stories/202206080002.html
+2022 | How Bangladesh benefitted from “elite bargain” | The Business Standard, Bangladesh, May | https://www.tbsnews.net/thoughts/how-bangladesh-benefitted-elite-bargain-430822
+`,
+
+mediaReviews: `
+2023 | Why development depends on a national elite’s shared vision | D+C Development and Cooperation | https://dandc.eu/en/article/oxford-scholar-rehabilitates-much-maligned-term-aid
+2022 | Why some countries are poor and others are not | John Richards, Inroads, December | https://inroadsjournal.ca/why-some-countries-are-poor-and-others-are-not/
+2022 | Book review: Gambling on Development | From Poverty to Power, Oxfam, August | https://frompoverty.oxfam.org.uk/book-review-gambling-on-development-by-stefan-dercon/
+2022 | Clear-eyed about the political nature of development | The Kathmandu Post, August | https://kathmandupost.com/art-culture/2022/08/06/gambling-on-development-why-some-countries-win-and-others-lose-is-clear-eyed-about-the-political-nature-of-development
+2022 | The secret of development? Ask the elite | David Pilling, Financial Times, June | https://www.ft.com/content/e1f203a4-2b6a-4fe3-b29b-5517d1207696
+2022 | Review: Gambling on Development | African Business, May | https://african.business/2022/05/finance-services/review-gambling-on-development-by-stefan-dercon
 `
 };
