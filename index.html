@@ -99,7 +99,7 @@ const title=r=>{if(!/^(https?:\/\/\S+|[\w.() -]+\.pdf)$/i.test(r.u||''))return e
 const fill=(id,l)=>$(id).replaceChildren(...l.map((r,i)=>{const li=el('li'),d=el('div');d.append(title(r));if(r.st)d.append(el('strong',r.st));if(r.d){const s=el('small',r.d);if(/^https?:/.test(r.j||'')){const a=el('a','Publisher’s page');a.href=r.j;s.append('. ',a)}d.append(s)}li.append(el('b',i&&l[i-1].y===r.y?'':r.y),d);return li}));
 const P=rows(S.policy),A=rows(S.articles);
 fill('policylist',P);fill('podcastlist',rows(S.podcasts));fill('articlelist',A);fill('paperlist',rows(S.papers));
-fill('newlist',[...A.filter(r=>!/^\d+$/.test(r.y)).map(r=>({...r,st:r.y})),...A.filter(r=>/^\d+$/.test(r.y)).slice(0,1),...rows(S.papers).slice(0,1),...P.slice(0,2)]);
+fill('newlist',[...A.filter(r=>!/^\d+$/.test(r.y)).map(r=>({...r,st:r.y})),...A.filter(r=>/^\d+$/.test(r.y)).slice(0,1),...rows(S.papers).slice(0,1),...P.slice(0,1),...rows(S.alsonew)]);
 $('booklist').append(...rows(S.books).map(r=>{const d=el('div'),h=el('h3');h.append(title(r));h.firstChild.className='';d.append(h,el('p',(r.d||'')+(/\.$/.test(r.d)?' ':', ')+r.y));return d}));
 $('updated').textContent=S.updated||'';
 const pic=(src,alt,ok)=>{const i=new Image();i.alt=alt;i.onload=()=>ok(i);i.src=src};

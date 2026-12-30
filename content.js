@@ -24,6 +24,11 @@ photo: ``,   /* optional: upload a picture next to this file and write its name 
 
 updated: `December 2026`,
 
+/* Anything extra you want shown at the end of New, whatever its date */
+alsonew: `
+2026 | Implementing elite bargains | With Kurtis Lockhart, The Africa Urban Lab Podcast, June | https://www.buzzsprout.com/2604291/episodes/19279386-stefan-dercon-on-implementing-elite-bargins
+`,
+
 policy: `
 2026 | Mismatched incentives and wrong geographies: the risk of making aid harmful | ISPI, December | https://www.ispionline.it/en/publication/mismatched-incentives-and-wrong-geographies-the-risk-of-making-aid-harmful-254264
 2026 | Why development cannot be imported | Oxford Geopolitica, December | https://oxfordgeopolitica.substack.com/p/why-development-cannot-be-imported
@@ -32,9 +37,11 @@ policy: `
 2026 | Cash has to fill the gap in the poorest places on earth | With Nick Allardice, Center for Global Development, July | https://www.cgdev.org/blog/no-one-stepping-people-poorest-places-earth-cash-has-fill-gap
 2026 | Making aid work in the new geopolitical era will be an uphill battle | Foreword to the Atlantic Council’s Freedom and Prosperity Atlas, April | https://www.atlanticcouncil.org/content-series/freedom-and-prosperity-around-the-world/making-aid-work-in-the-new-geopolitical-era-will-be-an-uphill-battle/
 2025 | Rethinking aid in a contested world | Kiel Working Paper 2301, October | https://ideas.repec.org/p/zbw/ifwkwp/331880.html
+2025 | The Tories are making a fatal mistake in push to cut UK foreign aid to a new low | The Independent | https://www.independent.co.uk/voices/uk-aid-tory-cuts-badenoch-africa-b2842464.html
 2025 | Doing more with less: why foreign aid should prioritise foundational learning now | VoxDev, September | https://voxdev.org/topic/education/doing-more-less-why-foreign-aid-should-prioritise-foundational-learning-now
 2025 | The future of foreign aid | Discussion with Rachel Glennerster, VoxDev, May | https://voxdev.org/topic/voxdev-event-future-foreign-aid
 2025 | Best buys meet political realities: the political economy of education research | VoxDev, April | https://voxdev.org/topic/education/best-buys-meet-political-realities-political-economy-education-research
+2025 | Musk is wrong about foreign aid | The Independent | https://www.independent.co.uk/voices/musk-trump-starmer-foreign-aid-defence-b2707990.html
 2024 | Additional jobs mean additional incomes | D+C Development and Cooperation, December | https://www.dandc.eu/en/article/stefan-dercon-oxford-university-explains-why-low-income-countries-cannot-develop-without
 2024 | Anticipating aid before a crisis | With Ashley Pople, Center for Global Development, July | https://www.cgdev.org/blog/cash-calamity-anticipatory-action-flood-resilience
 2024 | Time to act is now | On economic reform in Pakistan, Dawn, April | https://www.dawn.com/news/1826612
@@ -67,15 +74,15 @@ podcasts: `
 articles: `
 Forthcoming | The political economy of foreign aid, past, present and future | Annual Review of Economics | aid-review.pdf
 Forthcoming | Growth in low-income countries: politics, policies, progress and predation | Journal of Economic Perspectives | growth-paper.pdf
-Forthcoming | Proud to belong: the impact of ethics training on police officers in Ghana | With Donna Harris, Oana Borcan, Bruno Schettini, Danila Serra and Henry Telli, American Economic Journal: Applied Economics | ghana-police.pdf | https://www.aeaweb.org/articles?id=10.1257/app.20250977
-Conditionally accepted | Group versus individual coaching for rural social protection programs: evidence from Uganda, Philippines, and Bangladesh | With Emily Beam, Lasse Brune, Narayan Das and others, American Economic Review: Insights | group-coaching.pdf | https://www.nber.org/papers/w34309
-2026 | Aspiring to a better future: can a simple psychological intervention reduce poverty? | With Kate Orkin, Robert Garlick, Mahreen Mahmud, Richard Sedlmayr and Johannes Haushofer, Review of Economic Studies | kenya-aspirations.pdf | https://doi.org/10.1093/restud/rdag100
-2026 | Anticipatory cash transfers for flood-affected households | With Ashley Pople, Ruth Hill and Ben Brunckhorst, World Bank Economic Review | https://doi.org/10.1093/wber/lhag016
-2026 | An agenda for implementation science in education | With Noam Angrist, Tahir Andrabi and others, Science | https://www.bsg.ox.ac.uk/news/global-education-research-must-shift-controlled-studies-what-works-scale-researchers-say
-2026 | The future in mind: aspirations and long-term outcomes in rural Ethiopia | With Tanguy Bernard, Kate Orkin, Giulio Schinaia and Alemayehu Seyoum Taffesse, Quarterly Journal of Economics | https://doi.org/10.1093/qje/qjag002
+Forthcoming | Proud to belong: the impact of ethics training on police officers in Ghana | With Donna Harris, Oana Borcan, Bruno Schettini, Danila Serra and Henry Telli, American Economic Journal: Applied Economics | Ghana_Paper___AEJ_Applied.pdf | https://www.aeaweb.org/articles?id=10.1257/app.20250977
+Conditionally accepted | Group versus individual coaching for rural social protection programs: evidence from Uganda, Philippines, and Bangladesh | With Emily Beam, Lasse Brune, Narayan Das and others, American Economic Review: Insights | Group_vs__Individual_Coaching.pdf | https://www.nber.org/papers/w34309
+2026 | Aspiring to a better future: can a simple psychological intervention reduce poverty? | With Kate Orkin, Robert Garlick, Mahreen Mahmud, Richard Sedlmayr and Johannes Haushofer, Review of Economic Studies | https://doi.org/10.1093/restud/rdag100
+2026 | The importance of being early? Anticipatory cash transfers for flood-affected households | With Ashley Pople, Ruth Hill and Ben Brunckhorst, World Bank Economic Review | https://doi.org/10.1093/wber/lhag016
+2026 | An agenda for implementation science in education | With Noam Angrist, Tahir Andrabi and others, Science | https://www.science.org/doi/10.1126/science.aee7868
+2026 | The future in mind: aspirations and long-term outcomes in rural Ethiopia | With Tanguy Bernard, Kate Orkin, Giulio Schinaia and Alemayehu Seyoum Taffesse, Quarterly Journal of Economics | Aspirations_Ethiopia_QJE.pdf | https://doi.org/10.1093/qje/qjag002
 2024 | Mind the gap between education policy and practice | With Noam Angrist, Nature Human Behaviour | https://doi.org/10.1038/s41562-024-02013-4
-2024 | The political economy of economic policy advice | Journal of African Economies | https://ideas.repec.org/a/oup/jafrec/v33y2024isupplement_2pii26-ii38..html
-2022 | Impacts of industrial and entrepreneurial jobs on youth: 5-year experimental evidence on factory job offers and cash grants in Ethiopia | With Christopher Blattman and Simon Franklin, Journal of Development Economics | https://ideas.repec.org/a/eee/deveco/v156y2022ics0304387821001619.html
+2024 | The political economy of economic policy advice | Journal of African Economies | https://doi.org/10.1093/jae/ejae027
+2022 | Impacts of industrial and entrepreneurial jobs on youth: 5-year experimental evidence on factory job offers and cash grants in Ethiopia | With Christopher Blattman and Simon Franklin, Journal of Development Economics | https://www.sciencedirect.com/science/article/abs/pii/S0304387821001619
 `,
 
 papers: `
@@ -85,21 +92,19 @@ papers: `
 `,
 
 books: `
-2023 | Driving Digital Transformation: Lessons from Seven Developing Countries | With Benno Ndulu, Elizabeth Stuart and Peter Knaack, Oxford University Press. Free to read. | https://library.oapen.org/handle/20.500.12657/62890
+2023 | Driving Digital Transformation: Lessons from Seven Developing Countries | With Benno Ndulu, Elizabeth Stuart and Peter Knaack, Oxford University Press. Free to read. | https://global.oup.com/academic/product/driving-digital-transformation-9780192872845
 2016 | Dull Disasters? How Planning Ahead Will Make a Difference | With Daniel Clarke, Oxford University Press. Free to read. | https://global.oup.com/academic/product/dull-disasters-9780198785576?cc=gb&lang=en
-2004 | Insurance Against Poverty | Editor, Oxford University Press |
+2004 | Insurance Against Poverty | Editor, Oxford University Press | https://global.oup.com/academic/product/insurance-against-poverty-9780199276837
 `,
 
 /* ---- The lists below appear on the separate page media.html ---- */
 
 media: `
-2025 | The Tories are making a fatal mistake in push to cut UK foreign aid to a new low | By Stefan Dercon, The Independent | https://www.independent.co.uk/voices/uk-aid-tory-cuts-badenoch-africa-b2842464.html
 2025 | What the closure of USAID is really costing the world | Financial Times, August | https://www.ft.com/content/0a13ad23-eaa8-475d-a2a9-5e67ff0b2756
 2025 | Africa must deal with a world of shrinking aid | Financial Times | https://www.ft.com/content/9396cee1-c1c2-4e34-ad75-37dbd77f1176
 2025 | Myanmar earthquake aid complicated by its isolation | The New York Times, March | https://www.nytimes.com/2025/03/28/world/asia/myanmar-earthquake-aid.html
 2025 | Aid cannot make poor countries rich | The Economist, March | https://www.economist.com/finance-and-economics/2025/03/06/aid-cannot-make-poor-countries-rich
 2025 | Can international aid survive in a crumbling world order? | Financial Times, March | https://www.ft.com/content/b3667445-a242-46fb-bcb3-0a21386ce355
-2025 | Musk is wrong about foreign aid | By Stefan Dercon, The Independent | https://www.independent.co.uk/voices/musk-trump-starmer-foreign-aid-defence-b2707990.html
 2025 | African elites should align themselves with their countries’ needs | The Economist, special report, January | https://www.economist.com/special-report/2025/01/06/african-elites-should-align-themselves-with-their-countries-needs
 2022 | Will Ethiopia’s peace deal last? | Expert round-up, Foreign Policy, December | https://foreignpolicy.com/author/stefan-dercon/
 2022 | What’s the secret sauce that lets some poor countries prosper? | Interview, NPR, December | https://www.npr.org/sections/goatsandsoda/2022/12/05/1138927037/whats-the-secret-sauce-that-lets-some-poor-countries-prosper
