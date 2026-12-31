@@ -179,5 +179,23 @@ mediaReviews: `
 2022 | Clear-eyed about the political nature of development | The Kathmandu Post, August | https://kathmandupost.com/art-culture/2022/08/06/gambling-on-development-why-some-countries-win-and-others-lose-is-clear-eyed-about-the-political-nature-of-development
 2022 | The secret of development? Ask the elite | David Pilling, Financial Times, June | https://www.ft.com/content/e1f203a4-2b6a-4fe3-b29b-5517d1207696
 2022 | Review: Gambling on Development | African Business, May | https://african.business/2022/05/finance-services/review-gambling-on-development-by-stefan-dercon
+`,
+
+/* ---- The lists below appear on the separate page affiliations.html ----
+   One line per organisation:  Organisation | Location | Role | Link       */
+
+affiliations: `
+Center for Global Development | Washington, DC and London | Non-Resident Fellow | https://www.cgdev.org/
+Centre for Economic Policy Research (CEPR) | London and Paris | Fellow | https://cepr.org/
+Abdul Latif Jameel Poverty Action Lab (J-PAL) | Cambridge, Massachusetts | Affiliated Professor | https://www.povertyactionlab.org/
+Bureau for Research and Economic Analysis of Development (BREAD) | International network | Fellow | https://www.ibread.org/
+Centre for Disaster Protection | London | Board member | https://www.disasterprotection.org/
+Centre for Energy, Finance and Development (CEFD) | Rio de Janeiro | Advisory board member | https://cefd.eco/en/
+Growth Teams | Africa and India | Advisory board member | https://www.growth-teams.org/
+Policy Innovation Research Center (PIRC) | Addis Ababa | Advisory board member | https://pircd.org/
+TIDE Centre (Technology and Industrialisation for Development) | Oxford | Advisory board member | https://oxford-tide.org/
+UN Committee for Development Policy | New York | Member, 2022 to 2024 | https://policy.desa.un.org/our-work/committee-for-development-policy
+Women’s Economic Empowerment and Digital Finance (WEE-DiFine), BRAC | Dhaka | Advisory board member | https://bigd.bracu.ac.bd/all-projects/womens-economic-empowerment-and-digital-finance-wee-difine/about-wee-difine
+Charter Cities Institute | Washington, DC | Advisory board member | https://chartercitiesinstitute.org/
 `
 };

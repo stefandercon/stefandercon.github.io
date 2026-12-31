@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Other affiliations</title>
+<meta name="claude:search" content="Affiliations page on Stefan Dercon's website: fellowships, boards and advisory boards, each with organisation, location, role and link. White text on a dark blue background.">
+<meta name="description" content="Affiliations of Stefan Dercon, University of Oxford: fellowships, boards and advisory boards.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+*{box-sizing:border-box}
+body{color-scheme:dark;margin:0;background:#1f2a3e;color:#fff;font:19px/1.6 "Source Sans 3",system-ui,sans-serif}
+h1,h2,.name{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.15;margin:0;text-wrap:balance}
+a{color:#fff;text-underline-offset:3px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid #6fb1f5;outline-offset:3px}
+.in{padding-inline:max(20px,calc((100vw - 1120px)/2))}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 32px;padding-block:22px;border-bottom:1px solid #56617a}
+.name{font-size:30px}.name a{text-decoration:none}
+main{padding-block:44px 70px}
+h1{font-size:clamp(32px,4.4vw,44px);max-width:20em}
+section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:14px 48px;border-top:1px solid #56617a;margin-top:40px;padding-top:36px}
+h2{font-size:27px}p{margin:0 0 1em;max-width:66ch}p:last-child{margin:0}
+@media(max-width:760px){section{grid-template-columns:minmax(0,1fr)}}
+table{width:100%;margin-top:32px;border-collapse:collapse;text-align:left}
+th,td{padding:11px 24px 11px 0;vertical-align:top;line-height:1.35}
+thead th{font-weight:400;font-size:16px;padding-top:4px}tbody th{font-weight:600;width:50%}
+td{width:25%}
+@media(max-width:620px){thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}tr,tbody th,td{display:block;width:auto;padding:0}tr{padding:11px 0}td{font-size:17px}}
+</style>
+</head>
+<body>
+<header class="in"><div class="name"><a href="index.html">Stefan Dercon</a></div><a href="index.html">Back to the main page</a></header>
+<main class="in">
+<h1>Other affiliations</h1>
+<table><thead><tr><th scope="col">Organisation</th><th scope="col">Location</th><th scope="col">Role</th></tr></thead><tbody id="affiliations"></tbody></table>
+</main>
+<script src="content.js"></script>
+<script>
+/* The list on this page is kept in content.js */
+for(const line of (window.SITE.affiliations||'').split('\n')){
+const [org,place,role,u]=line.split('|').map(x=>x.trim());if(!org)continue;
+const tr=document.createElement('tr'),th=document.createElement('th'),a=document.createElement(/^https?:/.test(u||'')?'a':'span');
+th.scope='row';a.textContent=org;if(a.tagName==='A')a.href=u;th.append(a);tr.append(th);
+for(const x of [place,role]){const td=document.createElement('td');td.textContent=x||'';tr.append(td)}
+document.getElementById("affiliations").append(tr)}
+</script>
+</body>
+</html>
